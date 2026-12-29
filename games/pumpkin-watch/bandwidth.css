@@ -1,0 +1,9 @@
+.bandwidth-dialog{width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box}
+.bandwidth-dialog>p,.bandwidth-run>small{font-size:.85rem;line-height:1.5}
+.bandwidth-run{margin-top:20px;padding-top:12px;border-top:1px solid #75616b}
+.bandwidth-run h3{margin:0 0 6px;font-size:1rem}
+.bandwidth-table{width:100%;border-collapse:collapse;margin:12px 0;table-layout:fixed;font-size:.85rem}
+.bandwidth-table caption{text-align:left;margin-bottom:8px}
+.bandwidth-table th,.bandwidth-table td{padding:7px 4px;text-align:right;overflow-wrap:anywhere}
+.bandwidth-table th:first-child{text-align:left;width:42%}
+.bandwidth-table tr[data-kind=total]{font-weight:bold;border-top:1px solid #75616b}

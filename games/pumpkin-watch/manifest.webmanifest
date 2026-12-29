@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Pumpkin Watch",
+  "short_name": "Pumpkin Watch",
+  "description": "An offline solo watch. Protect the farm anywhere.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#201d2a",
+  "theme_color": "#201d2a",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

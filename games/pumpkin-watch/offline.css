@@ -1,0 +1,17 @@
+.offline-edition [hidden],
+.offline-edition #create,
+.offline-edition #join-form,
+.offline-edition .divider,
+.offline-edition .room-code-line,
+.offline-edition #room-invite,
+.offline-edition #ready,
+.offline-edition #start,
+.offline-edition #lobby-note,
+.offline-edition #prep-ready-status,
+.offline-edition .shared-tag,
+.offline-edition .team-tarot,
+.offline-edition .lobby-chat { display: none !important; }
+.offline-download { border-top: 1px solid #77654f; margin-top: 1.25rem; padding-top: 1rem; }
+.offline-download p { font-size: .85rem; line-height: 1.5; }
+.offline-download .quiet { min-height: 44px; }
+#offline-download-status { color: #e5c38d; }

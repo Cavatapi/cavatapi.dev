@@ -1,0 +1,404 @@
+{
+  "sampleRate": 24000,
+  "channels": 1,
+  "bits": 16,
+  "reviewRound": 4,
+  "cues": [
+    {
+      "id": "corn",
+      "name": "Popcorn stalk — attack",
+      "file": "corn.wav",
+      "version": 3,
+      "approval": "keep",
+      "seconds": 0.409625,
+      "sha256": "4474fdc68369d4411942c434064502ffe5683807a1c3a2adecf2d19363ba5677"
+    },
+    {
+      "id": "cannon",
+      "name": "Pumpkin cannon — fire",
+      "file": "cannon.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.30504166666666666,
+      "sha256": "61f3daaa51ae18a65747d7bae598466bd74cfa9851cca874f6ce8b5614678f56"
+    },
+    {
+      "id": "cannon-hit",
+      "name": "Pumpkin cannon — impact",
+      "file": "cannon-hit.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.255,
+      "sha256": "3463459b2ee42cfa4ecfb1ebdf3f877479b57219c67b67cfb3fe9414957b3ab4"
+    },
+    {
+      "id": "spores",
+      "name": "Spore mushroom — attack",
+      "file": "spores.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 0.345,
+      "sha256": "f1331cfeedd1120f777b2b1820e936b6adcab305c9ea87185a345fc5daf01e21"
+    },
+    {
+      "id": "vine",
+      "name": "Stranglevine — grab",
+      "file": "vine.wav",
+      "version": 4,
+      "approval": "keep",
+      "seconds": 0.7332916666666667,
+      "sha256": "3e4bc9b58e1d9171bbabf66d7f71bc58b170054446f1b1926875656be7610bdc"
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble fence — hit",
+      "file": "bramble.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.23,
+      "sha256": "66a27a9261fc9d47ea5dec14e3eacc89d1922768753c0d0a02fe9f88f51efe25"
+    },
+    {
+      "id": "flower",
+      "name": "Moonflower — produces seeds",
+      "file": "flower.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 0.18,
+      "sha256": "55bd411026df247032ed17f3352d6e6e1664d0067c9c0546712c5de95dc4f181"
+    },
+    {
+      "id": "lantern",
+      "name": "Lanternpod — lights up",
+      "file": "lantern.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 0.505,
+      "sha256": "5eb1bc9fb27483d985ed43230051b49440afed4755ba8f7a4bff86a093de664d"
+    },
+    {
+      "id": "candle",
+      "name": "Candlepod — activates",
+      "file": "candle.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.46,
+      "sha256": "a4c37cafb62784ac7a00f8ddeff7d9d0432df542ecc1dffa5fd1788921106ae6"
+    },
+    {
+      "id": "hammer",
+      "name": "Hammervine — repairs",
+      "file": "hammer.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.34891666666666665,
+      "sha256": "f649c814d164e10c6cba2df6859017a44b36fc0c9ca765b35479d046b6744d37"
+    },
+    {
+      "id": "ecto",
+      "name": "Ectofungus — activates",
+      "file": "ecto.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.845,
+      "sha256": "91bc649de9a1503d207a4706a75e5d4f4b871044067aebdfbc6000f427204701"
+    },
+    {
+      "id": "aggro",
+      "name": "Aggro-shroom — triggers",
+      "file": "aggro.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.4550416666666667,
+      "sha256": "941c9aa78f1f296b41ae3b211b1092c7d1dbc34e223058a69fbc71c8f5b8ea39"
+    },
+    {
+      "id": "grave",
+      "name": "Gravetomb — triggers",
+      "file": "grave.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.475,
+      "sha256": "94eb34391a744f19a46a14e8022a4d200345c388630bfc055123cbd4317ad5cf"
+    },
+    {
+      "id": "throw",
+      "name": "Pumpkin player — throws",
+      "file": "throw.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 0.138875,
+      "sha256": "18c78626682e9a70038bff6ee4d5ed3acbf7d8a030d7ffbca1d0db7def1ed6e3"
+    },
+    {
+      "id": "burst",
+      "name": "Pumpkin player — burst",
+      "file": "burst.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.255,
+      "sha256": "cb2499cf751bfb5aa61e85bd3b0fa4b2a1637f994e5303281974fc7ebceccb45"
+    },
+    {
+      "id": "sweep",
+      "name": "Scarecrow — sweep",
+      "file": "sweep.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 0.425,
+      "sha256": "5f7eadf843a1a51c98bae7629c4375a42a23ca6a70ffd7bcd37898fae92105cf"
+    },
+    {
+      "id": "hurt",
+      "name": "Player — takes damage",
+      "file": "hurt.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 0.329375,
+      "sha256": "a9f3b98e1486270856b584b03f8a500f1c624de98f700ec8510edbe1a0fc187f"
+    },
+    {
+      "id": "down",
+      "name": "Player — becomes a ghost",
+      "file": "down.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.745,
+      "sha256": "7252cd5eb9bdf1bdcf43f1413ed1c3b9dad807c5e3d8eac90f8cf10ffee7f6ab"
+    },
+    {
+      "id": "respawn",
+      "name": "Player — returns",
+      "file": "respawn.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.62,
+      "sha256": "490df4dc43e31c863370185f32103c311215db809cd383a3eb978b4321b97c94"
+    },
+    {
+      "id": "plant",
+      "name": "Plant — placed",
+      "file": "plant.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.24,
+      "sha256": "3e5b986b18f6bf37022d2176e6773292eb3b71db04c70c34f372d741d3fedc71"
+    },
+    {
+      "id": "plant-lost",
+      "name": "Plant — destroyed",
+      "file": "plant-lost.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.485,
+      "sha256": "8e926418fac438989f61b0076ed7f6728ba555d98de733b9b2cb22b9008dc487"
+    },
+    {
+      "id": "repair",
+      "name": "Building — repair complete",
+      "file": "repair.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.625,
+      "sha256": "96b289516f20e8d01b8e8484a242ec5ecabbd444e061d64c8344166a4373de32"
+    },
+    {
+      "id": "building-hit",
+      "name": "Building — takes damage",
+      "file": "building-hit.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 0.39670833333333333,
+      "sha256": "01581dbd1250655b0b9f9b9e8bcef8c643c4435f02fd74305eb9a390de9504a0"
+    },
+    {
+      "id": "building-lost",
+      "name": "Building — destroyed",
+      "file": "building-lost.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 1.1508333333333334,
+      "sha256": "842b922d8dc1e7a323f532fd16a3311c054ef1170bb94398394a5fd5b738d933"
+    },
+    {
+      "id": "skeleton",
+      "name": "Skeleton — defeated",
+      "file": "skeleton.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 0.3545833333333333,
+      "sha256": "439e7421819b05da3e1bc78c5ac09298bc8fcaf2dd2541c126f39a16b439b406"
+    },
+    {
+      "id": "bat",
+      "name": "Bat — defeated",
+      "file": "bat.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.25,
+      "sha256": "3bdd60234af4c4ae00538628fb9ffaae5a7191c2716eab282ccab4c95feb2648"
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost — defeated",
+      "file": "ghost.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.68,
+      "sha256": "88b88d58d84496cfe67dd3b0cca0c91adb40064c8a298ab94b788aa40231db66"
+    },
+    {
+      "id": "boss",
+      "name": "Boss — arrives",
+      "file": "boss.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 1.425,
+      "sha256": "3deb26cc2e5c3ca461f0ee972c9a29da313c54741d867ff73d83d0facdf0daae"
+    },
+    {
+      "id": "danger",
+      "name": "Farmhouse — danger warning",
+      "file": "danger.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.585,
+      "sha256": "c240f215fcd7a0c067d035f76fd8b76f3cab2662c7245954dd478958b5dead23"
+    },
+    {
+      "id": "seed",
+      "name": "Moonseed — collected",
+      "file": "seed.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.275,
+      "sha256": "50c7bcf28c2f72d5456e65a26415371242e95a591a39ee579b61aabcb92c6c1c"
+    },
+    {
+      "id": "magnet",
+      "name": "Magnet — pulls in seeds",
+      "file": "magnet.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.505,
+      "sha256": "7e82327d84e169cd9d212856c422d7248d1a06438a3ce831dd2e2138f726015c"
+    },
+    {
+      "id": "purchase",
+      "name": "Shop — successful purchase",
+      "file": "purchase.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.76,
+      "sha256": "44e42d8934ab4b20dcd2ee2c1dd1d1db180174e34cec04621b9b5f754d3f7bb5"
+    },
+    {
+      "id": "upgrade",
+      "name": "Shop — upgrade purchased",
+      "file": "upgrade.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.8150416666666667,
+      "sha256": "cd794ce4f79fd489e65364f6ac574c556a8eb14556f14a90f73c92052b508c0a"
+    },
+    {
+      "id": "denied",
+      "name": "Action — unavailable",
+      "file": "denied.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.16558333333333333,
+      "sha256": "bc3b8e4014003f3c305a68cd46dd41e27c30dbcfe20bf867b0da3f902ab8aa6a"
+    },
+    {
+      "id": "deal",
+      "name": "Magic — cards revealed",
+      "file": "deal.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.5750416666666667,
+      "sha256": "2ff670599ff01849664ab920b6c8eafaf036d49fead446aaff88a8f32ebd7932"
+    },
+    {
+      "id": "magic",
+      "name": "Magic — card selected",
+      "file": "magic.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.7,
+      "sha256": "5e872fa1c079e41e389d444414bab4f63dce9afaa24e5cb548fc644e5e2762cb"
+    },
+    {
+      "id": "click",
+      "name": "Menu — select or open",
+      "file": "click.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.06458333333333334,
+      "sha256": "c7861fdc23400f630268e917b4b7e1511dafe6d27dec8b1ea37cab0618d7f2d4"
+    },
+    {
+      "id": "join",
+      "name": "Multiplayer — player joins",
+      "file": "join.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.555,
+      "sha256": "e8e3a56fa594ed29757841de28c8c773bf8e234e336263db518098d0b44a1086"
+    },
+    {
+      "id": "ready",
+      "name": "Multiplayer — ready",
+      "file": "ready.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.2665416666666667,
+      "sha256": "6935d2af1ac5e268ae9facb41262d4a6a821b2ea3634874c644495b4c3966978"
+    },
+    {
+      "id": "night",
+      "name": "Run / night — starts",
+      "file": "night.wav",
+      "version": 2,
+      "approval": "keep",
+      "seconds": 1.46,
+      "sha256": "36807022278079aaec25b7b35b9656cbf00fc045eefd08bbc71db527130fff11"
+    },
+    {
+      "id": "clear",
+      "name": "Night — cleared",
+      "file": "clear.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 1.235,
+      "sha256": "7b590a1dee708bd662dcd56032290dbf48e18f579e002b3d6107980d623e9a9f"
+    },
+    {
+      "id": "score",
+      "name": "Score — tally",
+      "file": "score.wav",
+      "version": 3,
+      "approval": "keep-for-now",
+      "seconds": 1.195,
+      "sha256": "c749988f9d653ddb6267fd4130f71a65a189623a655e104b1d139ed0d88b862f"
+    },
+    {
+      "id": "candy",
+      "name": "Candy — reward paid",
+      "file": "candy.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 0.745,
+      "sha256": "2bfaf428a9f8cc7d76032d3f90c69818db09bff5d0ece0af6375851ab47357a1"
+    },
+    {
+      "id": "over",
+      "name": "Run — ends",
+      "file": "over.wav",
+      "version": 1,
+      "approval": "keep",
+      "seconds": 1.395,
+      "sha256": "9c2cac1703586d73a64832b93f51344137d113e46aa680af060d13302837f0ba"
+    }
+  ]
+}

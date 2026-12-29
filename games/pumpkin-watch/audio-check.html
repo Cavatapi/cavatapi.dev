@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pumpkin Watch · Audio check</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#211e29;color:#f4e7d5}
+    body{max-width:620px;margin:32px auto;padding:0 20px;line-height:1.5}
+    h1{line-height:1.15}a{color:#ffd198}button{font:inherit;padding:12px 16px;min-height:48px;cursor:pointer;background:#433444;color:inherit;border:1px solid #866975;border-radius:8px}
+    .tests{display:grid;gap:12px;margin:24px 0}audio{width:100%;margin:8px 0}pre,textarea{box-sizing:border-box;width:100%;white-space:pre-wrap;overflow-wrap:anywhere;background:#16141d;color:inherit;border:1px solid #685463;border-radius:8px;padding:12px;font:13px/1.5 monospace}
+    textarea{min-height:220px}#result{min-height:3em}small{color:#c5b5bc}
+  </style>
+</head>
+<body>
+  <p><a href="./">← Back to Pumpkin Watch</a></p>
+  <h1>Audio check</h1>
+  <p>Try each button once with your phone’s media volume turned up. Each test stops the previous one.</p>
+  <div class="tests">
+    <button id="tone">1. Play a short test tone</button>
+    <button id="effect">2. Play a game sound</button>
+    <button id="stream">3. Play the title music</button>
+    <button id="download">4. Download and play the title music</button>
+    <button id="stop">Stop audio</button>
+  </div>
+  <audio id="player" controls preload="none"></audio>
+  <p id="result" role="status" aria-live="polite">Ready. This page uses the phone’s audio APIs without the game running.</p>
+  <h2>Results to share</h2>
+  <p>Tap “Copy results” after testing, then paste them into our chat. Also tell me which tests you could hear.</p>
+  <button id="copy">Copy results</button>
+  <textarea id="report" readonly aria-label="Audio test results"></textarea>
+  <small>Results stay on this page. Copying them does not send them anywhere.</small>
+  <script type="module" src="./audio-check.js"></script>
+</body>
+</html>
